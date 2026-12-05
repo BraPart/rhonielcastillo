@@ -252,3 +252,27 @@ img.av{object-fit:cover}
 .sb h3{font-size:20px;margin:0 0 14px}
 .chp{display:flex;flex-wrap:wrap;gap:8px}
 .chp span{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:6px 13px;font-size:13.5px;color:var(--mut)}
+/* mobile fixes */
+.cbox>*,.about>*,.hgrid>*,.row>*{min-width:0}
+.row{grid-template-columns:repeat(2,minmax(0,1fr))}
+input,textarea,select{max-width:100%}
+fieldset.stars{min-width:0}
+@media(max-width:600px){
+nav{height:60px;gap:10px}
+.logo{font-size:15px;gap:8px;min-width:0}
+.logo img{width:32px;height:32px}
+.lt small{display:none}
+.nbtn{padding:0;width:42px;height:42px;justify-content:center}
+.nbtn .wt{display:none}
+.burger{width:42px;height:42px}
+.row{grid-template-columns:minmax(0,1fr)}
+.hero{padding-top:100px}
+.wfab{width:52px;height:52px}.wfab svg{width:26px;height:26px}
+.cbox{padding:22px}
+.btns .btn,.cta .btn{flex:1 1 100%;justify-content:center}
+.stats b{font-size:34px}
+}
+form{grid-template-columns:minmax(0,1fr)}
+label:not(.chk){grid-template-columns:minmax(0,1fr)}
+.ph label{min-width:0}
+input[type=file]{min-width:0;width:100%}
