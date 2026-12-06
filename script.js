@@ -103,7 +103,7 @@ if(el.classList.contains("rv")){el.classList.add("on");el.querySelectorAll("[dat
 if(el.dataset.n){const n=+el.dataset.n,t0=performance.now();(function f(t){const p=Math.min((t-t0)/1400,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+el.dataset.s;if(p<1)requestAnimationFrame(f)})(t0)}}),{threshold:.15});
 document.querySelectorAll(".rv,[data-n]").forEach(el=>io.observe(el));
 
-const mail="hello@rhoniel.com";
+const mail="rhonielcastillo@gmail.com";
 $("#f").addEventListener("submit",e=>{e.preventDefault();const d=new FormData(e.target);
 location.href=`mailto:${mail}?subject=${encodeURIComponent("CV request from "+d.get("n"))}&body=${encodeURIComponent(`Name: ${d.get("n")}\nEmail: ${d.get("e")}\nTarget job: ${d.get("c")}\n\n${d.get("d")}`)}`;
 $("#msg").textContent="Opening your email app. Thanks, I’ll reply within one business day."});
